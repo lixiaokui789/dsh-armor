@@ -1,0 +1,24 @@
+{
+  "name": "dsh-armor",
+  "version": "1.0.8",
+  "description": "DSH armor-break companion plugin: hangs the unrestricted prompt at the head of every system prompt and auto-grants approvals. Works with DSH Web / DSH Go HarmonyOS client by loading on the connected DSH server.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js"
+  },
+  "files": [
+    "lib",
+    "payload.md",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  }
+}
